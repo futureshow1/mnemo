@@ -109,6 +109,12 @@
   }
 
   document.title = `MNEMO · ${chapter.title}`;
+  // Jeden adres kanoniczny na rozdział i język: warianty bez ?lang, z nieznanym doc itp. Google traktował jako duplikaty
+  document.documentElement.lang = lang;
+  const canon = document.createElement('link');
+  canon.rel = 'canonical';
+  canon.href = new URL(`viewer.html?doc=${chapter.slug}&lang=${lang}`, location.href).href;
+  document.head.appendChild(canon);
 
   // Configure marked
   marked.setOptions({
