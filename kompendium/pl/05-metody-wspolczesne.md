@@ -73,7 +73,7 @@ Dodatkowy bonus: gdy wyjaśniasz prosto, **łączysz nową wiedzę z istniejąc�
 
 **Idea.** Naprzemienne uczenie różnych typów problemów lepsze niż blok jednego typu.
 
-**Eksperyment Rohrer & Pashler (2007).** Studenci uczący się rozwiązywać zadania z geometrii (objętości czterech rodzajów brył).
+**Eksperyment Rohrer & Taylor (2007).** Studenci uczący się rozwiązywać zadania z geometrii (objętości czterech rodzajów brył).
 
 - Grupa "blokowa": 12 zadań typu A, 12 typu B, 12 typu C, 12 typu D.
 - Grupa "interleaved": A B C D, znowu A B C D, na przemian.

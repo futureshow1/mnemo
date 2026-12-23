@@ -87,7 +87,7 @@ The most powerful technique for numbers. Each digit is mapped to one or two cons
 
 After learning 0–99 (a one-time week of work), you can memorize any number: split into pairs of digits, convert each into an image, link as a sequence (best in a palace).
 
-This is the system Akira Haraguchi used to memorize 100,000 digits of π.
+Akira Haraguchi used the same principle — digits into syllables, syllables into words and stories — for 100,000 digits of π, but built it on Japanese kana syllables rather than Major consonants.
 
 ### Dominic system
 
@@ -95,10 +95,10 @@ Created by eight-time world champion Dominic O'Brien. Specifically for **long se
 
 Each digit (0–9) maps to a letter (1=A, 2=B, 3=C, 4=D, 5=E, 6=S, 7=G, 8=H, 9=N, 0=O). Each pair of digits (00–99) maps to a **specific person** with those initials + a **characteristic action**.
 
-- 13 → A.C. → Albert Einstein → writing equation
+- 15 → A.E. → Albert Einstein → writing equation
 - 27 → B.G. → Bill Gates → clicking laptop
 
-To remember 1327 → person 13 (Einstein) performs action 27 (clicks laptop). One image = 4 digits.
+To remember 1527 → person 15 (Einstein) performs action 27 (clicks laptop). One image = 4 digits.
 
 ### PAO system (Person-Action-Object)
 

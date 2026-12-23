@@ -26,7 +26,7 @@ Dose: **150 min/week** moderate (brisk walk, swim, bike) or **75 min/week** inte
 
 ### Diet — fuel for memory
 
-**MIND Diet** (a Mediterranean / DASH hybrid). Studies show ~50% reduction in Alzheimer's risk with strict adherence, ~35% with moderate.
+**MIND Diet** (a Mediterranean / DASH hybrid). Observational studies (Morris et al., 2015) linked strict adherence with ~50% lower Alzheimer's risk, ~35% with moderate. Caveat: a 2023 randomized trial (Barnes et al., *NEJM*) found no significant advantage over a usual diet with mild calorie restriction after 3 years — treat MIND as a sensible pattern, not a cure.
 
 Eat: leafy greens daily, other vegetables daily, **berries** (especially blueberries) 2×/week, nuts daily, legumes 4+×/week, whole grains daily, **fatty fish** (salmon, mackerel — omega-3) 1+×/week, poultry 2+×/week, **olive oil** as main fat.
 
@@ -112,7 +112,7 @@ Concrete daily practices: 30 min walk minimum, 5 new foreign words/day in Anki, 
 
 **Myth 2: Photographic memory is common.** False. True eidetic memory is very rare (mostly children, fading by adolescence). Memory champions don't "photograph" — they encode symbolically.
 
-**Myth 3: Brain training apps raise intelligence.** False in the strong sense. Apps improve performance **on the apps' tasks** (near transfer). No solid evidence for far transfer to real life. Lumosity paid a $50M FTC settlement (2016) for false dementia claims. Better: Anki + real skills + aerobic exercise.
+**Myth 3: Brain training apps raise intelligence.** False in the strong sense. Apps improve performance **on the apps' tasks** (near transfer). No solid evidence for far transfer to real life. Lumosity settled with the FTC in 2016 over unfounded dementia claims: a $50M judgment, suspended because of the company's finances — it actually paid $2M. Better: Anki + real skills + aerobic exercise.
 
 **Myth 4: Left brain = analytical, right brain = creative.** False. Lateralization exists in narrow sense (language). All higher functions engage both hemispheres in complex networks.
 

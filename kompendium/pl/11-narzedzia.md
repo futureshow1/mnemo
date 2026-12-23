@@ -115,7 +115,7 @@ Większość aplikacji typu "brain training" daje efekty **lokalne** (poprawiasz
 
 - **Strona:** lumosity.com
 - **Cecha:** kolorowe gry, codzienna sesja.
-- **Słabe:** **FTC ugoda 50 mln USD** (2016) za fałszywe twierdzenia o wpływie na demencję. Ostrożność.
+- **Słabe:** **ugoda z FTC** (2016: zapłacone 2 mln USD z zasądzonych 50 mln) za fałszywe twierdzenia o wpływie na demencję. Ostrożność.
 
 ### Peak, Elevate, CogniFit — alternatywy
 

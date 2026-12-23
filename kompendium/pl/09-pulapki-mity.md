@@ -30,7 +30,7 @@ Co więcej, nawet Sołomon Szereszewski (sekcja 06), który miał quasi-fotograf
 
 - Aplikacje **poprawiają wyniki w samych zadaniach z aplikacji** (bliski transfer).
 - Nie ma solidnych dowodów na **transfer do realnego życia** (daleki transfer).
-- Lumosity w 2016 r. zapłaciło **50 mln USD ugody z FTC** (Federal Trade Commission USA) za fałszywe twierdzenia o wpływie na demencję.
+- Lumosity w 2016 r. zawarło ugodę z FTC (Federal Trade Commission USA) za nieuzasadnione twierdzenia o wpływie na demencję: zasądzono **50 mln USD**, ale ze względu na sytuację finansową firmy wykonanie zawieszono — faktycznie zapłaciło **2 mln USD**.
 
 **Co działa lepiej:**
 

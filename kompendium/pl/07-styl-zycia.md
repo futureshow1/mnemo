@@ -53,7 +53,7 @@ Wśród wszystkich interwencji niefarmakologicznych badania pokazują, że **aer
 
 ### MIND Diet (jedna z najlepiej zbadanych)
 
-Kombinacja diety śródziemnomorskiej i DASH, zaprojektowana pod ochronę kognitywną. Badania (Morris i wsp.) pokazują **redukcję ryzyka choroby Alzheimera o ~50%** przy ścisłym stosowaniu, ~35% przy umiarkowanym.
+Kombinacja diety śródziemnomorskiej i DASH, zaprojektowana pod ochronę kognitywną. Badania obserwacyjne (Morris i wsp., 2015) wiązały ścisłe stosowanie z **ok. 50% niższym ryzykiem choroby Alzheimera**, ~35% przy umiarkowanym. Uwaga: randomizowane badanie z 2023 r. (Barnes i wsp., *NEJM*) nie wykazało po 3 latach istotnej przewagi nad zwykłą dietą z lekkim deficytem kalorii — traktuj MIND jako rozsądny wzorzec, nie lek.
 
 **Co jeść (codziennie/często):**
 

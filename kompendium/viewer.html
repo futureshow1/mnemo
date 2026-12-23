@@ -94,11 +94,49 @@
     { slug: '14-golden-dawn-crowley', label: 'EN/14', title: 'Golden Dawn & Crowley' }
   ];
 
+  // Explicit slug mapping PL ↔ EN — not by array index, because EN has
+  // fewer chapters and the index-based mapping silently sent the wrong doc.
+  const PL_TO_EN = {
+    '00-wprowadzenie': '00-introduction',
+    '01-historia': '01-history',
+    '02-nauka-o-pamieci': '02-science',
+    '03-zasady': '03-principles',
+    '04-techniki-klasyczne': '04-techniques',
+    '05-metody-wspolczesne': '04-techniques',          // no direct EN
+    '06-mistrzowie': '05-masters',
+    '07-styl-zycia': '06-lifestyle-age-pitfalls',
+    '08-aplikacja-wiekowa': '06-lifestyle-age-pitfalls',
+    '09-pulapki-mity': '06-lifestyle-age-pitfalls',
+    '10-cwiczenia': '07-exercises-tools-path',
+    '11-narzedzia': '07-exercises-tools-path',
+    '12-sciezka-osobista': '07-exercises-tools-path',
+    '13-giordano-bruno': '13-giordano-bruno',
+    '14-zloty-brzask-crowley': '14-golden-dawn-crowley'
+  };
+  const EN_TO_PL = {
+    '00-introduction': '00-wprowadzenie',
+    '01-history': '01-historia',
+    '02-science': '02-nauka-o-pamieci',
+    '03-principles': '03-zasady',
+    '04-techniques': '04-techniki-klasyczne',
+    '05-masters': '06-mistrzowie',
+    '06-lifestyle-age-pitfalls': '07-styl-zycia',
+    '07-exercises-tools-path': '10-cwiczenia',
+    '13-giordano-bruno': '13-giordano-bruno',
+    '14-golden-dawn-crowley': '14-zloty-brzask-crowley'
+  };
   const params = new URLSearchParams(window.location.search);
-  const slug = params.get('doc') || '00-wprowadzenie';
   const lang = MNEMO.lang();
-
   const chapters = lang === 'en' ? CHAPTERS_EN : CHAPTERS_PL;
+
+  // A slug from the other language (e.g. a PL link opened by a reader whose
+  // stored language is EN) is translated through the explicit map instead of
+  // silently falling back to the first chapter.
+  let slug = params.get('doc') || '00-wprowadzenie';
+  if (!chapters.some(c => c.slug === slug)) {
+    const map = lang === 'en' ? PL_TO_EN : EN_TO_PL;
+    if (map[slug]) slug = map[slug];
+  }
   const chapterIdx = chapters.findIndex(c => c.slug === slug);
   const chapter = chapters[chapterIdx] || chapters[0];
 
@@ -229,37 +267,6 @@
     updateScroll();
   }
 
-  // Explicit slug mapping PL ↔ EN — not by array index, because EN has
-  // fewer chapters and the index-based mapping silently sent the wrong doc.
-  const PL_TO_EN = {
-    '00-wprowadzenie': '00-introduction',
-    '01-historia': '01-history',
-    '02-nauka-o-pamieci': '02-science',
-    '03-zasady': '03-principles',
-    '04-techniki-klasyczne': '04-techniques',
-    '05-metody-wspolczesne': '04-techniques',          // no direct EN
-    '06-mistrzowie': '05-masters',
-    '07-styl-zycia': '06-lifestyle-age-pitfalls',
-    '08-aplikacja-wiekowa': '06-lifestyle-age-pitfalls',
-    '09-pulapki-mity': '06-lifestyle-age-pitfalls',
-    '10-cwiczenia': '07-exercises-tools-path',
-    '11-narzedzia': '07-exercises-tools-path',
-    '12-sciezka-osobista': '07-exercises-tools-path',
-    '13-giordano-bruno': '13-giordano-bruno',
-    '14-zloty-brzask-crowley': '14-golden-dawn-crowley'
-  };
-  const EN_TO_PL = {
-    '00-introduction': '00-wprowadzenie',
-    '01-history': '01-historia',
-    '02-science': '02-nauka-o-pamieci',
-    '03-principles': '03-zasady',
-    '04-techniques': '04-techniki-klasyczne',
-    '05-masters': '06-mistrzowie',
-    '06-lifestyle-age-pitfalls': '07-styl-zycia',
-    '07-exercises-tools-path': '10-cwiczenia',
-    '13-giordano-bruno': '13-giordano-bruno',
-    '14-golden-dawn-crowley': '14-zloty-brzask-crowley'
-  };
   MNEMO.onLangChange((newLang) => {
     const map = newLang === 'en' ? PL_TO_EN : EN_TO_PL;
     const nextSlug = map[slug] || (newLang === 'en' ? '00-introduction' : '00-wprowadzenie');

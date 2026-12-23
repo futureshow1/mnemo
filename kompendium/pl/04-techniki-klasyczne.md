@@ -240,14 +240,14 @@ Ta wersja jest międzynarodowa — nie wymaga rymowania w konkretnym języku.
 | 1 | t, d (jedna kreska pionowa, jak t) |
 | 2 | n (dwie kreski pionowe w n) |
 | 3 | m (trzy kreski pionowe w m) |
-| 4 | r (last litera "fou**r**", "cztery") |
+| 4 | r (czte**r**y, ang. fou**r**) |
 | 5 | l (rzymskie L = 50) |
 | 6 | j, sz, cz (lustrzane odbicie 6 ~ J) |
 | 7 | k, g (K = dwie 7-ki) |
 | 8 | f, w (pisane f ma dwie pętle jak 8) |
 | 9 | p, b (lustrzane odbicia) |
 
-Samogłoski (a, e, i, o, u, y) i spółgłoski h/w/y są **wolne** — dodajesz je do utworzenia słów.
+Samogłoski (a, ą, e, ę, i, o, ó, u, y) oraz h są **wolne** — dodajesz je do utworzenia słów.
 
 **Przykład:** liczba **314** → m, t, r → MOTOR, MIATR, MITRA. Wybierasz najmocniejszy obraz: silnik motoru.
 
@@ -255,7 +255,7 @@ Samogłoski (a, e, i, o, u, y) i spółgłoski h/w/y są **wolne** — dodajesz 
 
 Po nauczeniu się systemu dla 0–99 (raz w życiu, ~tydzień pracy) możesz zapamiętać dowolną liczbę: rozbijasz ją na pary cyfr, każdą zamieniasz na obraz, łączysz w sekwencję (najlepiej w pałacu).
 
-To system, którym Akira Haraguchi zapamiętał 100 000 cyfr π.
+Podobną zasadę — cyfry zamieniane na sylaby, a sylaby na słowa i historie — zastosował Akira Haraguchi przy 100 000 cyfr π, tyle że oparł ją na japońskich sylabach kana, a nie na spółgłoskach Majora.
 
 ---
 
@@ -280,11 +280,11 @@ Każda cyfra (0–9) odpowiada literze:
 
 Każdej **parze cyfr (00–99)** przypisujesz **konkretną osobę** o tych inicjałach + **akcję** charakterystyczną dla tej osoby.
 
-- 13 → A.C. → Albert Einstein → pisze równanie na tablicy
+- 15 → A.E. → Albert Einstein → pisze równanie na tablicy
 - 27 → B.G. → Bill Gates → klika na laptopie
-- 50 → E.O. → Elvis → tańczy
+- 50 → E.O. → Eliza Orzeszkowa → pisze gęsim piórem
 
-Aby zapamiętać liczbę 1327 → osoba 13 (Einstein) wykonuje akcję 27 (klika na laptopie). Jeden obraz = 4 cyfry.
+Aby zapamiętać liczbę 1527 → osoba 15 (Einstein) wykonuje akcję 27 (klika na laptopie). Jeden obraz = 4 cyfry.
 
 Dla 6-cyfrowej: osoba (pierwsza para) + akcja (druga para) + obiekt-rekwizyt osoby (trzecia para). System **PAO** (Person-Action-Object) — rozszerzenie Dominica.
 

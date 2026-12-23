@@ -91,7 +91,7 @@ Critical view: most apps give local effects (better at the apps), weak transfer 
 Exception: for seniors, brain-training apps have small benefits in maintaining function.
 
 - **BrainHQ** (brainhq.com) — strongest research base (Posit Science, 300+ publications).
-- **Lumosity** (lumosity.com) — most popular, controversial (FTC $50M settlement 2016).
+- **Lumosity** (lumosity.com) — most popular, controversial (2016 FTC settlement: $2M paid of a $50M judgment).
 - **Peak / Elevate / CogniFit** — alternatives.
 
 ### Memory sport

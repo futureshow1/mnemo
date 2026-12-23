@@ -64,7 +64,7 @@ Praktyka: aplikacje **Anki** i **SuperMemo** automatyzują obliczanie tych odst�
 
 Naprzemienna nauka różnych typów problemów daje lepszy transfer wiedzy niż uczenie się jednego typu na raz. Brzmi nielogicznie — bo natychmiastowe wyniki są niższe — ale **długoterminowe wyniki są o 50–125% lepsze**.
 
-Rozsey i Pashler (2007): studenci uczący się geometrii. Grupa "blokowa" rozwiązywała 12 zadań typu A, 12 typu B, 12 typu C. Grupa "interleaved" rozwiązywała na przemian. Test po tygodniu: grupa interleaved — **63%**, blokowa — **20%**.
+Rohrer i Taylor (2007): studenci uczyli się obliczać objętość czterech rzadko spotykanych brył. Grupa „blokowa” ćwiczyła zadania typ po typie, grupa „przeplatana” — wymieszane. W trakcie ćwiczeń lepiej szło grupie blokowej, ale w teście po tygodniu: przeplatana — **63%**, blokowa — **20%**.
 
 Praktyka: nie ucz się dwie godziny tylko algebry. Mieszaj algebrę z geometrią z trygonometrią. Mieszaj słówka z różnych pól semantycznych. Mózg uczy się **rozróżniać typy problemów**, nie tylko algorytm.
 

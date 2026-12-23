@@ -37,7 +37,7 @@ Tomasz daje cztery zasady mnemoniki:
 
 ## Giulio Camillo (~1480–1544)
 
-Włoski filozof i kabalista. Stworzył **L'Idea del Teatro** — fizyczną drewnianą konstrukcję w kształcie odwróconego amfiteatru. Wewnątrz, na siedmiu poziomach (planety) i siedmiu pionach (sephiroth), umieścił kilkaset symbolicznych obrazów reprezentujących całość wiedzy.
+Włoski filozof i kabalista. Stworzył **L'Idea del Teatro** — fizyczną drewnianą konstrukcję w kształcie odwróconego amfiteatru. Wewnątrz, w siedmiu pionach (planety, powiązane z sefirotami) i na siedmiu poziomach (etapy stworzenia), umieścił kilkaset symbolicznych obrazów reprezentujących całość wiedzy.
 
 Pokazał konstrukcję królowi Francji Franciszkowi I, który go wsparł finansowo. Camillo nigdy nie ukończył dzieła ani nie spisał kompletnego klucza. Zachował się tylko opis — i fascynacja kolejnych pokoleń.
 
@@ -99,7 +99,7 @@ Jego metoda: każdej parze cyfr (00–99) przypisał obraz (krzesło, koń, kró
 
 ## Piotr Woźniak (ur. 1962)
 
-**Polski wkład w światową naukę uczenia się.** Student informatyki UAM w Poznaniu. W 1985 r. zaczyna pracować nad systemem fiszek z optymalnymi odstępami — pisanym najpierw na papierze, potem (1987) w Pascalu.
+**Polski wkład w światową naukę uczenia się.** Studiował biologię molekularną na UAM i informatykę na Politechnice Poznańskiej. W 1985 r. zaczyna pracować nad systemem fiszek z optymalnymi odstępami — pisanym najpierw na papierze, potem (1987) w Pascalu.
 
 Stworzony przez niego algorytm **SM-2** (1987) leży do dziś u podstaw większości aplikacji do nauki ze fiszkami. Późniejsze wersje: SM-4, SM-8, SM-15, SM-17, SM-18.
 

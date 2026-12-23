@@ -64,7 +64,7 @@ Practice: **Anki** and **SuperMemo** automate this. The SM-2 algorithm (by Polis
 
 Alternating different problem types gives better transfer than blocking one type at a time. Counterintuitive — immediate results are lower — but **long-term results are 50–125% better**.
 
-Rohrer & Pashler (2007): students learning geometry. The "blocked" group solved 12 type-A, 12 type-B, 12 type-C. The "interleaved" group alternated. Test a week later: interleaved — **63%**, blocked — **20%**.
+Rohrer & Taylor (2007): students learned to compute the volumes of four unfamiliar solids. The "blocked" group practised one problem type at a time; the "interleaved" group got them mixed. During practice the blocked group did better — but on a test a week later: interleaved — **63%**, blocked — **20%**.
 
 Practice: do not study only algebra for two hours. Mix algebra with geometry with trig. Mix vocabulary across semantic fields. The brain learns to **distinguish problem types**, not just an algorithm.
 

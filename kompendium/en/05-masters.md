@@ -28,7 +28,7 @@ Medieval monasteries built their "palaces" on these principles to remember psalm
 
 ## Giulio Camillo (~1480–1544)
 
-Italian philosopher and Kabbalist. Created **L'Idea del Teatro** — a physical wooden construction in the form of an inverted amphitheatre. Inside, on seven levels (planets) and seven verticals (sephiroth), he placed hundreds of symbolic images representing the totality of knowledge.
+Italian philosopher and Kabbalist. Created **L'Idea del Teatro** — a physical wooden construction in the form of an inverted amphitheatre. Inside, in seven vertical gangways (the planets, tied to the sephiroth) and on seven levels (stages of creation), he placed hundreds of symbolic images representing the totality of knowledge.
 
 He demonstrated it to King Francis I of France, who funded him. Camillo never finished the work or wrote down a complete key. Only descriptions survive — and the fascination of later generations.
 
@@ -74,7 +74,7 @@ His method: each pair of digits (00–99) was assigned an image (chair, horse, k
 
 ## Piotr Woźniak (b. 1962)
 
-**Poland's contribution to global learning science.** Computer-science student at AMU in Poznań. In 1985 he begins working on a flashcard system with optimal intervals — first on paper, then (1987) in Pascal.
+**Poland's contribution to global learning science.** Studied molecular biology at Adam Mickiewicz University and computer science at Poznań University of Technology. In 1985 he begins working on a flashcard system with optimal intervals — first on paper, then (1987) in Pascal.
 
 His **SM-2 algorithm** (1987) underlies most current spaced-repetition apps. Later versions: SM-4, SM-8, SM-15, SM-17, SM-18.
 
